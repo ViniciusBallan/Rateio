@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- id main: o codigo do template (ViewCompat) procura ele, nao apagar -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- total atualizado pelo registerForActivityResult -->
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total: R$ 0,00"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/btCadastrarPessoa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar Pessoas" />
+
+    <Button
+        android:id="@+id/btLancarDespesa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lançar Despesas" />
+
+    <Button
+        android:id="@+id/btRatear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ratear Conta" />
+
+    <Button
+        android:id="@+id/btGerenciarPessoas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gerenciar Pessoas" />
+
+</LinearLayout>
